@@ -87,7 +87,7 @@ export const loginController = async (req, res) => {
         const payload = {
             user_id: user_exist._id,
             email: user_exist.email,
-            role: user_exist.role 
+            role: user_exist.role
         };
 
 
